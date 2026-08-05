@@ -7,7 +7,7 @@ function calcularValores(valorCompra, clientePremium){
 
     if(valorCompra >= 500){
         frete = 0;
-    }else if(valorCompra > 200 && valorCompra < 500){
+    }else if(valorCompra >= 200 && valorCompra < 500){
         frete = 15;
     }else if(valorCompra < 200){
         frete = 30;
@@ -17,7 +17,7 @@ function calcularValores(valorCompra, clientePremium){
         frete = 0;
     }
 
-    const valorTotal = valorCompra + frete;
+    const valorFinal = valorCompra + frete;
     return Number(valorFinal.toFixed(2));
 }
 
